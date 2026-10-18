@@ -1,0 +1,13 @@
+{
+  "name": "proje-yonetim",
+  "version": "2.0.0",
+  "description": "Jira benzeri proje yönetim uygulaması (Faz 1 + Faz 2)",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --no-warnings --test \"test/*.test.js\"",
+    "demo": "node scripts/demo-seed.js"
+  }
+}
